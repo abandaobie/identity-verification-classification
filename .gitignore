@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
 .DS_Store
-results/outputs_cm_seed_*/
+results/outputs_cm_seed_[0-9]*/
